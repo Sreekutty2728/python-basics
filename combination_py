@@ -1,0 +1,7 @@
+items=[1,"apple",'a',1,"apple",'a',3,1]
+search=input("Enter the element to count:")
+count=0
+for item in items:
+    if str(item)==search:
+        count+=1
+print(search,"appears",count,"times")
